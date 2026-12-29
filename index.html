@@ -106,6 +106,8 @@
 <script src="baqayaInsan.js"></script><script src="maraya.js"></script><script src="malaz.js"></script>
 <script src="migratingwounds.js"></script><script src="noHarbor.js"></script><script src="waiting.js"></script>
 <script src="ghorbatAlAbwab.js"></script>
+<script src="marafealrouh.js"></script>
+
 
 <script>
     const coversList = document.getElementById('covers-list');
@@ -154,8 +156,8 @@
             'migratingwounds': [typeof migratingwounds !== 'undefined' ? migratingwounds : [], "جِرَاحٌ مُهَاجِرَة"],
             'noHarbor': [typeof noHarborPoems !== 'undefined' ? noHarborPoems : [], "رَاحِلٌ بِلَا مَرْفَأ"],
             'waiting': [typeof waitingPoems !== 'undefined' ? waitingPoems : [], "عَلَى كَفِّ الانْتِظَارِ"],
-            // تفعيل الربط للديوان الجديد غُـرْبَةُ الأبْـوَابِ
-            'ghorbatAlAbwab': [typeof ghorbatAlAbwabPoems !== 'undefined' ? ghorbatAlAbwabPoems : [], "غُـرْبَةُ الأبْـوَابِ"]
+            'ghorbatAlAbwab': [typeof ghorbatAlAbwabPoems !== 'undefined' ? ghorbatAlAbwabPoems : [], "غُـرْبَةُ الأبْـوَابِ"],
+            'marafeAlRouh': [typeof marafeAlRouhPoems !== 'undefined' ? marafeAlRouhPoems : [], "مَرَافِئُ الرُّوحِ"]
         };
         currentDiwan = types[type][0];
         document.getElementById('diwan-name').innerText = types[type][1];
